@@ -1,6 +1,6 @@
 % Practical 1
 % Title / Sub Topic: Create a simple Knowledge Base using facts, predicates, clauses, and goals (Student-Course Database)
-% Description (from supplied PDF): Write a basic Visual Prolog program to define a simple Knowledge Base of facts (e.g., student-course enrollment or a "likes" relationship database) to understand the core structure of Domains, Predicates, Clauses, and Goals.
+% Description : Write a basic Visual Prolog program to define a simple Knowledge Base of facts (e.g., student-course enrollment or a "likes" relationship database) to understand the core structure of Domains, Predicates, Clauses, and Goals.
 
 student(abhishek).
 student(riya).
