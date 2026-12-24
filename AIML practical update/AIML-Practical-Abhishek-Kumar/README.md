@@ -1,7 +1,7 @@
 # AIML Practical Experiments
 
 **Student:** Abhishek Kumar  
-**Roll No.:** RU-25-10051  
+**ERP ID-.:** RU-25-10051  
 **Subject:** Artificial Intelligence and Machine Learning
 
 This repository contains all 30 practical experiments arranged unit-wise according to the supplied practical syllabus.
